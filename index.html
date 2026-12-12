@@ -1,20 +1,42 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-  </head>
-  <body>
-    <header>O | A</header>
-    <nav>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Olivia &amp; Alexander — September 26, 2026</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="Olivia and Alexander — home">O | A</a>
+
+    <nav class="site-nav" aria-label="Main navigation">
       <ul>
-        <li><a href=""></a>Home</li>
-        <li><a href=""></a>Our Story</li>
-        <li><a href=""></a>Details</li>
-        <li><a href=""></a>RSVP</li>
-        <li><a href=""></a>Registry</li>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#details">Details</a></li>
+        <li><a href="#rsvp">RSVP</a></li>
+        <li><a href="#registry">Registry</a></li>
       </ul>
     </nav>
-  </body>
+  </header>
+
+  <main>
+    <!-- 2.2 Hero: names, invitation line, date and venue, couple photo -->
+    <section id="home" class="hero"></section>
+
+    <!-- 2.2 Our Story: heading, heart divider, paragraph, photo -->
+    <section id="story" class="story"></section>
+
+    <!-- 2.2 Details: venue, quick actions, wedding timeline cards -->
+    <section id="details" class="details"></section>
+
+    <!-- 2.2 RSVP form (Netlify) -->
+    <section id="rsvp" class="rsvp"></section>
+
+    <!-- Registry section -->
+    <section id="registry" class="registry"></section>
+  </main>
+</body>
 </html>
