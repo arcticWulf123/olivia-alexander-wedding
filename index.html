@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Olivia &amp; Alexander — September 26, 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Montserrat:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/main.js" defer></script>
 </head>
@@ -11,144 +14,257 @@
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <a class="logo" href="#home" aria-label="Olivia and Alexander — home">O | A</a>
+    <img class="site-header__mark" src="images/header-mark-left.svg" alt="" width="22" height="22">
+    <a class="site-header__logo" href="#home" aria-label="Olivia and Alexander — home">O | A</a>
 
-    <nav class="site-nav" aria-label="Main navigation">
-      <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#story">Our Story</a></li>
-        <li><a href="#details">Details</a></li>
-        <li><a href="#rsvp">RSVP</a></li>
-        <li><a href="#registry">Registry</a></li>
-      </ul>
+    <nav class="site-nav" aria-label="Primary">
+      <a class="site-nav__link" href="#home" aria-current="page">Home</a>
+      <a class="site-nav__link" href="#story">Our Story</a>
+      <a class="site-nav__link" href="#details">Details</a>
+      <a class="site-nav__link" href="#rsvp">RSVP</a>
+      <a class="site-nav__link" href="#registry">Registry</a>
     </nav>
+
+    <img class="site-header__mark" src="images/header-mark-right.svg" alt="" width="20" height="20">
+    <a class="btn btn--primary site-header__cta" href="#rsvp">RSVP now</a>
   </header>
 
   <main id="main">
-    <!-- Hero -->
     <section id="home" class="hero">
-      <div class="hero__content">
-        <p class="hero__eyebrow">Together with their families</p>
+      <img class="hero__floral" src="images/watercolor-floral.png" alt="" aria-hidden="true">
 
-        <h1 class="hero__names">
-          <span class="hero__name">Olivia</span>
-          <span class="hero__amp" aria-hidden="true">&amp;</span>
-          <span class="hero__name">Alexander</span>
-        </h1>
+      <p class="hero__eyebrow">Together with their families</p>
 
-        <p class="hero__invitation">
-          request the pleasure of your company at the celebration of their marriage
-        </p>
+      <h1 class="hero__names">
+        <span class="hero__name hero__name--olivia">Olivia</span>
+        <span class="hero__and">and</span>
+        <span class="hero__name">Alexander</span>
+      </h1>
 
-        <img class="hero__seal" src="images/seal-monogram.svg" alt="" width="120" height="120">
+      <p class="hero__invite">Invite you to celebrate their wedding day</p>
+
+      <div class="hero__divider divider" aria-hidden="true">
+        <span class="divider__line"></span>
+        <img src="images/heart-divider.svg" alt="" width="12" height="12">
+        <span class="divider__line"></span>
       </div>
+
+      <span class="hero__rule" aria-hidden="true"></span>
 
       <div class="hero__photo">
-        <img src="images/hero-couple.jpg" alt="Olivia and Alexander smiling together">
+        <img class="hero__image" src="images/hero-couple.jpg" alt="Olivia and Alexander standing forehead to forehead beside a mountain lake">
+        <img class="hero__seal" src="images/seal-monogram.svg" alt="" width="68" height="68">
       </div>
 
-      <!-- Date and venue -->
-      <div class="hero__details">
-        <p class="hero__date">
-          <time datetime="2026-09-26T17:00">Saturday, September 26, 2026 at 5:00 PM</time>
-        </p>
-        <p class="hero__venue">The Grand Manor Estate · Charleston, SC</p>
+      <div id="venue" class="hero__details">
+        <p class="event__day">Saturday</p>
+
+        <div class="event__date">
+          <div class="event__side">
+            <span class="event__rule" aria-hidden="true"></span>
+            <span class="event__label">September</span>
+            <span class="event__rule" aria-hidden="true"></span>
+          </div>
+          <time class="event__number" datetime="2026-09-26">26</time>
+          <div class="event__side">
+            <span class="event__rule" aria-hidden="true"></span>
+            <span class="event__label">2026</span>
+            <span class="event__rule" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <p class="event__time">At <time datetime="2026-09-26T17:00">5:00 PM</time></p>
+
+        <div class="event__location">
+          <p class="event__venue">The Grand Manor Estate</p>
+          <p class="event__address">Charleston, South Carolina<span class="event__address-sep"> &bull; United States</span></p>
+        </div>
       </div>
 
-      <!-- Quick actions -->
-      <nav class="quick-actions" aria-label="Quick links">
-        <ul>
-          <li><a class="btn btn--outline" href="#details">View Venue</a></li>
-          <li><a class="btn btn--solid" href="#rsvp">Confirm RSVP</a></li>
-          <li><a class="btn btn--outline" href="#timeline">Wedding Timeline</a></li>
-          <li><a class="btn btn--outline" href="#registry">Gift Registry</a></li>
-        </ul>
-      </nav>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#rsvp">RSVP now</a>
+        <a class="btn btn--secondary" href="#venue">View venue</a>
+      </div>
     </section>
 
-    <!-- Our Story -->
+    <nav class="quick-actions" aria-label="Quick links">
+      <ul class="quick-actions__list">
+        <li>
+          <a class="quick-action" href="#venue">
+            <span class="quick-action__badge">
+              <img class="quick-action__icon quick-action__icon--sm" src="images/action-venue.svg" alt="" width="22" height="22">
+              <img class="quick-action__icon quick-action__icon--md" src="images/action-venue-md.svg" alt="" width="24" height="24">
+              <img class="quick-action__icon quick-action__icon--lg" src="images/action-venue-lg.svg" alt="" width="26" height="26">
+            </span>
+            <span class="quick-action__label">View <br>Venue</span>
+          </a>
+        </li>
+        <li>
+          <a class="quick-action" href="#rsvp">
+            <span class="quick-action__badge">
+              <img class="quick-action__icon quick-action__icon--sm" src="images/action-rsvp.svg" alt="" width="22" height="22">
+              <img class="quick-action__icon quick-action__icon--md" src="images/action-rsvp-md.svg" alt="" width="24" height="24">
+              <img class="quick-action__icon quick-action__icon--lg" src="images/action-rsvp-lg.svg" alt="" width="26" height="26">
+            </span>
+            <span class="quick-action__label">Confirm <br>RSVP</span>
+          </a>
+        </li>
+        <li>
+          <a class="quick-action" href="#timeline">
+            <span class="quick-action__badge">
+              <img class="quick-action__icon quick-action__icon--sm" src="images/action-timeline.svg" alt="" width="22" height="22">
+              <img class="quick-action__icon quick-action__icon--md" src="images/action-timeline-md.svg" alt="" width="24" height="24">
+              <img class="quick-action__icon quick-action__icon--lg" src="images/action-timeline-lg.svg" alt="" width="26" height="26">
+            </span>
+            <span class="quick-action__label">Wedding <br>Timeline</span>
+          </a>
+        </li>
+        <li>
+          <a class="quick-action" href="#registry">
+            <span class="quick-action__badge">
+              <img class="quick-action__icon quick-action__icon--sm" src="images/action-registry.svg" alt="" width="22" height="22">
+              <img class="quick-action__icon quick-action__icon--md" src="images/action-registry-md.svg" alt="" width="24" height="24">
+              <img class="quick-action__icon quick-action__icon--lg" src="images/action-registry-lg.svg" alt="" width="26" height="26">
+            </span>
+            <span class="quick-action__label">Gift <br>Registry</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
     <section id="story" class="story">
-      <div class="story__text">
+      <div class="story__text-col">
         <h2 class="section-title">Our Story</h2>
 
         <div class="divider" aria-hidden="true">
           <span class="divider__line"></span>
-          <span class="divider__heart">&hearts;</span>
+          <img src="images/heart-divider.svg" alt="" width="12" height="12">
           <span class="divider__line"></span>
         </div>
 
-        <p class="story__lead">
-          What began as a chance meeting grew into a friendship, then a love story, and now a lifetime together.
+        <p class="story__lead">Two hearts, one love.</p>
+
+        <p class="story__text">
+          We met on a crisp autumn evening in Charleston and quickly discovered a shared love for quiet coastal mornings, long dinners with family, and spontaneous road trips. Five years later, surrounded by the calm water where we said yes, we are overjoyed to invite you to celebrate the beginning of forever.
         </p>
-        <p>
-          We are so grateful for the people who have supported us along the way, and we can't wait to celebrate this next chapter with you.
-        </p>
+
+        <a class="btn btn--secondary story__cta" href="#details">Read full story</a>
       </div>
 
-      <div class="story__photo">
-        <img src="images/story.jpg" alt="Olivia and Alexander walking together" loading="lazy">
-      </div>
+      <img class="story__photo" src="images/story.jpg" alt="Olivia and Alexander walking hand in hand down a stone path toward a plantation house" width="560" height="420" loading="lazy">
     </section>
 
-    <!-- Details and timeline -->
-    <section id="details" class="details">
-      <h2 class="section-title">Wedding Details</h2>
+    <section id="details" class="schedule">
+      <h2 class="section-title section-title--schedule">Wedding Timeline</h2>
+      <p class="schedule__subtitle">September 26, 2026 &bull; The Grand Manor Estate</p>
 
-      <div class="details__venue">
-        <h3>The Grand Manor Estate</h3>
-        <address>
-          The Grand Manor Estate<br>
-          Charleston, SC
-        </address>
-        <p>
-          <time datetime="2026-09-26T17:00">Saturday, September 26, 2026 at 5:00 PM</time>
-        </p>
-      </div>
-
-      <div id="timeline" class="timeline">
-        <h3 class="timeline__title">Wedding Timeline</h3>
-
-        <ol class="timeline__list">
-          <li class="timeline__card">
-            <time class="timeline__time" datetime="2026-09-26T17:00">5:00 PM</time>
-            <h4 class="timeline__name">Ceremony</h4>
-          </li>
-          <li class="timeline__card">
-            <time class="timeline__time" datetime="2026-09-26T18:00">6:00 PM</time>
-            <h4 class="timeline__name">Cocktail Hour</h4>
-          </li>
-          <li class="timeline__card">
-            <time class="timeline__time" datetime="2026-09-26T19:00">7:00 PM</time>
-            <h4 class="timeline__name">Dinner &amp; Dancing</h4>
-          </li>
-        </ol>
-      </div>
+      <ol id="timeline" class="schedule__list">
+        <li class="schedule__card">
+          <time class="schedule__time" datetime="2026-09-26T17:00">5:00 PM</time>
+          <h3 class="schedule__name">The Ceremony</h3>
+          <p class="schedule__desc">Join us on the south lawn overlooking the misty lake for our vows and ring exchange.</p>
+        </li>
+        <li class="schedule__card">
+          <time class="schedule__time" datetime="2026-09-26T18:00">6:00 PM</time>
+          <h3 class="schedule__name">Cocktail Hour</h3>
+          <p class="schedule__desc">Chilled champagne, seasonal hors d&rsquo;oeuvres, and a live string quartet on the terrace.</p>
+        </li>
+        <li class="schedule__card">
+          <time class="schedule__time" datetime="2026-09-26T19:00">7:00 PM</time>
+          <h3 class="schedule__name">Dinner &amp; Dancing</h3>
+          <p class="schedule__desc">A candlelit evening of coastal dining, heartfelt toasts, and celebration in the ballroom.</p>
+        </li>
+      </ol>
     </section>
 
-    <!-- RSVP -->
     <section id="rsvp" class="rsvp">
-      <h2 class="section-title">RSVP</h2>
-      <p class="rsvp__intro">
-        We would be honored to have you celebrate with us. Kindly let us know if you can join.
-      </p>
+      <div class="rsvp__card">
+        <h2 class="rsvp__title">Kindly Respond</h2>
+        <p class="rsvp__deadline">Please RSVP by August 1, 2026</p>
 
-      <!-- 2.3: Netlify RSVP form (name="rsvp", data-netlify="true") goes here -->
+        <form class="rsvp__form" name="rsvp" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="rsvp">
+
+          <p class="honeypot">
+            <label for="bot-field">Leave this field empty</label>
+            <input id="bot-field" name="bot-field" type="text" tabindex="-1" autocomplete="off">
+          </p>
+
+          <div class="field">
+            <label class="field__label" for="name">Full name</label>
+            <input class="field__input" id="name" name="name" type="text" placeholder="Your full name" autocomplete="name" required>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="email">Email address</label>
+            <input class="field__input" id="email" name="email" type="email" placeholder="name@example.com" autocomplete="email" required>
+          </div>
+
+          <div class="field field--attendance">
+            <label class="field__label" for="attendance">Attendance</label>
+            <select class="field__input" id="attendance" name="attendance">
+              <option>Joyfully accepts</option>
+              <option>Regretfully declines</option>
+            </select>
+          </div>
+
+          <div class="field field--guests">
+            <label class="field__label" for="guests">Guests</label>
+            <select class="field__input" id="guests" name="guests">
+              <option>1 guest</option>
+              <option>2 guests</option>
+              <option>3 guests</option>
+              <option>4 guests</option>
+            </select>
+          </div>
+
+          <button class="btn btn--primary rsvp__submit" type="submit">Confirm RSVP</button>
+        </form>
+      </div>
     </section>
 
-    <!-- Registry -->
     <section id="registry" class="registry">
       <h2 class="section-title">Gift Registry</h2>
-      <p>
-        Your presence is the greatest gift. If you would like to give something more, our registry details will be shared here soon.
+      <p class="registry__text">
+        Your presence is the greatest gift. Registry details will be shared here soon.
       </p>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p class="site-footer__message">We can't wait to celebrate with you!</p>
-    <p class="site-footer__details">
-      <time datetime="2026-09-26">September 26, 2026</time> · The Grand Manor Estate · Charleston, SC
-    </p>
+    <p class="site-footer__message">We can&rsquo;t wait to celebrate with you!</p>
+    <img class="site-footer__ornament" src="images/footer-ornament.svg" alt="" width="12" height="12">
+
+    <div class="site-footer__divider divider" aria-hidden="true">
+      <span class="divider__line"></span>
+      <img src="images/heart-divider.svg" alt="" width="12" height="12">
+      <span class="divider__line"></span>
+    </div>
+
+    <p class="site-footer__date">Olivia &amp; Alexander &bull; September 26, 2026 &bull; Charleston, South Carolina</p>
   </footer>
+
+  <nav class="tab-bar" aria-label="Mobile navigation">
+    <a class="tab tab--active" href="#home" aria-current="location">
+      <img src="images/tab-home.svg" alt="" width="18" height="18">
+      <span>Home</span>
+    </a>
+    <a class="tab" href="#story">
+      <img src="images/tab-story.svg" alt="" width="18" height="18">
+      <span>Our Story</span>
+    </a>
+    <a class="tab" href="#details">
+      <img src="images/tab-details.svg" alt="" width="18" height="18">
+      <span>Details</span>
+    </a>
+    <a class="tab" href="#rsvp">
+      <img src="images/tab-rsvp.svg" alt="" width="18" height="18">
+      <span>RSVP</span>
+    </a>
+    <a class="tab" href="#registry">
+      <img src="images/tab-registry.svg" alt="" width="18" height="18">
+      <span>Registry</span>
+    </a>
+  </nav>
 </body>
 </html>
