@@ -746,3 +746,347 @@ select.field__input {
   font-weight: 600;
   color: var(--color-primary);
 }
+
+/* ------------------------------------------------------------------
+   Tablet — 768px frame
+   ------------------------------------------------------------------ */
+@media (min-width: 768px) {
+  body {
+    padding-bottom: 0;
+  }
+
+  .tab-bar {
+    display: none;
+  }
+
+  /* Header: wordmark left, inline nav right */
+  .site-header {
+    min-height: 72px;
+    padding: 0 41px;
+  }
+
+  .site-header__mark {
+    display: none;
+  }
+
+  .site-header__logo {
+    font-size: 22px;
+    letter-spacing: 3.5px;
+  }
+
+  .site-nav {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+  }
+
+  .site-nav__link {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--color-ink);
+  }
+
+  .site-nav__link:hover {
+    color: var(--color-accent);
+  }
+
+  /* Hero: photo left, invitation copy right */
+  .hero {
+    display: grid;
+    grid-template-columns: 320px 330px;
+    justify-content: center;
+    align-items: start;
+    column-gap: 36px;
+    row-gap: 16px;
+    padding: 74px 40px 75px;
+  }
+
+  .hero__photo {
+    grid-column: 1;
+    grid-row: 1 / span 5;
+    width: 320px;
+    height: 420px;
+  }
+
+  .hero__image {
+    height: 420px;
+    border-radius: var(--radius-md);
+  }
+
+  .hero__seal {
+    top: auto;
+    right: -37px;
+    bottom: 90px;
+    left: auto;
+    width: 74px;
+    height: 74px;
+    transform: none;
+  }
+
+  .hero__eyebrow {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 0;
+    padding: 0;
+  }
+
+  .hero__names {
+    grid-column: 2;
+    grid-row: 2;
+    padding: 0;
+    font-size: 41px;
+    line-height: 1.12;
+  }
+
+  .hero__name {
+    letter-spacing: 6.8px;
+  }
+
+  .hero__name--olivia {
+    letter-spacing: 7.6px;
+  }
+
+  .hero__and {
+    font-size: 38px;
+  }
+
+  .hero__invite {
+    grid-column: 2;
+    grid-row: 3;
+    padding: 0;
+    max-width: 200px;
+    justify-self: center;
+    line-height: 1.5;
+  }
+
+  .hero__rule {
+    display: none;
+  }
+
+  .hero__details {
+    grid-column: 2;
+    grid-row: 4;
+    gap: 8px;
+    padding: 0;
+  }
+
+  .hero__actions {
+    grid-column: 2;
+    grid-row: 5;
+    margin-top: 0;
+  }
+
+  .btn--secondary {
+    display: none;
+  }
+
+  .event__day,
+  .event__label,
+  .event__time {
+    font-size: 10px;
+  }
+
+  .event__date {
+    gap: 14px;
+  }
+
+  .event__rule {
+    width: 68px;
+  }
+
+  .event__number {
+    font-size: 42px;
+  }
+
+  .event__location {
+    gap: 10px;
+    margin-top: 8px;
+  }
+
+  .event__venue {
+    font-size: 30px;
+  }
+
+  .event__address {
+    font-size: 9.5px;
+  }
+
+  /* Quick actions: one row of four */
+  .quick-actions {
+    padding: 33px 40px 33px;
+  }
+
+  .quick-actions__list {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 686px;
+    margin-inline: auto;
+    padding: 0 25px;
+  }
+
+  .quick-action__badge {
+    width: 60px;
+    height: 60px;
+  }
+
+  .quick-action__icon--sm {
+    display: none;
+  }
+
+  .quick-action__icon--md {
+    display: block;
+  }
+
+  /* Story: copy left, photo right */
+  .story {
+    display: grid;
+    grid-template-columns: 330px 320px;
+    justify-content: center;
+    align-items: start;
+    column-gap: 36px;
+    row-gap: 0;
+    padding: 56px 40px;
+    text-align: left;
+  }
+
+  .story__text-col {
+    align-items: flex-start;
+    margin-top: 16px;
+  }
+
+  .story__text-col .section-title {
+    font-size: 28px;
+    letter-spacing: 5.6px;
+  }
+
+  .story .divider__line {
+    width: 60px;
+  }
+
+  .story__lead {
+    font-size: 22px;
+  }
+
+  .story__text {
+    max-width: 320px;
+    font-family: var(--font-body);
+    font-size: 12px;
+    line-height: 1.6;
+    color: var(--color-muted);
+  }
+
+  .story__photo {
+    max-width: none;
+    width: 320px;
+    height: 240px;
+  }
+
+  /* Timeline: three cards in a row */
+  .schedule {
+    gap: 18px;
+    padding: 48px 40px 56px;
+  }
+
+  .schedule .section-title {
+    font-size: 28px;
+    letter-spacing: 5.6px;
+  }
+
+  .schedule__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: stretch;
+    gap: 18px;
+    max-width: 690px;
+  }
+
+  .schedule__card {
+    max-width: none;
+    gap: 6px;
+  }
+
+  .schedule__name {
+    font-size: 24px;
+  }
+
+  .schedule__desc {
+    max-width: 170px;
+  }
+
+  /* RSVP: wider card, two fields side by side */
+  .rsvp {
+    padding: 48px 24px;
+  }
+
+  .rsvp__card {
+    max-width: 560px;
+    gap: 16px;
+    padding: 36px;
+  }
+
+  .rsvp__title {
+    font-size: 28px;
+    letter-spacing: 4.8px;
+  }
+
+  .rsvp__form {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 2px;
+  }
+
+  .rsvp__submit {
+    grid-column: 1 / -1;
+    justify-self: center;
+    margin-top: 2px;
+  }
+
+  /* Registry */
+  .registry {
+    padding: 56px 40px;
+  }
+
+  .registry .section-title {
+    font-size: 28px;
+    letter-spacing: 5.6px;
+  }
+
+  .registry__text {
+    max-width: 480px;
+    font-family: var(--font-body);
+    font-size: 12px;
+    line-height: 1.6;
+    color: var(--color-muted);
+  }
+
+  /* Footer */
+  .site-footer {
+    gap: 12px;
+    padding: 44px 24px;
+  }
+
+  .site-footer__message {
+    font-size: 30px;
+  }
+
+  .site-footer__ornament {
+    display: none;
+  }
+
+  .site-footer__divider {
+    display: flex;
+  }
+
+  .site-footer__date {
+    display: block;
+    margin: 0;
+    font-size: 9.5px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--color-muted);
+  }
+}
