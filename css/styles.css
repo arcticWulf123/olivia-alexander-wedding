@@ -1174,6 +1174,9 @@ select.field__input {
     z-index: 0;
     width: 346px;
     pointer-events: none;
+    /* The artwork has a near-white background baked in rather than real
+       transparency. Multiply blends it away against the page colour. */
+    mix-blend-mode: multiply;
   }
 
   .hero > *:not(.hero__floral) {
@@ -1251,6 +1254,7 @@ select.field__input {
     grid-column: 2;
     grid-row: 6;
     flex-direction: row;
+    justify-content: center;
     gap: 16px;
   }
 
