@@ -202,7 +202,8 @@
 
           <div class="field field--attendance">
             <label class="field__label" for="attendance">Attendance</label>
-            <select class="field__input" id="attendance" name="attendance">
+            <select class="field__input" id="attendance" name="attendance" required>
+              <option value="" selected disabled>Please choose</option>
               <option>Joyfully accepts</option>
               <option>Regretfully declines</option>
             </select>
@@ -211,6 +212,7 @@
           <div class="field field--guests">
             <label class="field__label" for="guests">Guests</label>
             <select class="field__input" id="guests" name="guests">
+              <option value="" selected disabled>Number of guests</option>
               <option>1 guest</option>
               <option>2 guests</option>
               <option>3 guests</option>

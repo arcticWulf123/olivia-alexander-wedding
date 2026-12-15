@@ -622,11 +622,6 @@ a {
   text-align: left;
 }
 
-.field--attendance,
-.field--guests {
-  display: none;
-}
-
 .field__label {
   font-size: 10px;
   font-weight: 500;
@@ -1391,11 +1386,6 @@ select.field__input {
 
   .rsvp__form {
     gap: 22px;
-  }
-
-  .field--attendance,
-  .field--guests {
-    display: flex;
   }
 
   .field__label {
