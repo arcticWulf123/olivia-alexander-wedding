@@ -16,6 +16,7 @@
   --color-input-border: #d8d6ce;
   --color-placeholder: #8a929a;
   --color-footer-end: #cfdce7;
+  --color-danger: #8c3b3b;
 
   --font-heading: "Cormorant Garamond", Georgia, serif;
   --font-script: "Great Vibes", "Brush Script MT", cursive;
@@ -667,6 +668,31 @@ select.field__input {
 
 .rsvp__submit {
   justify-self: center;
+}
+
+.rsvp__submit:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.rsvp__thanks,
+.rsvp__error {
+  margin: 0;
+  max-width: 320px;
+  text-align: center;
+}
+
+.rsvp__thanks {
+  font-family: var(--font-heading);
+  font-size: 17px;
+  line-height: 1.45;
+  color: var(--color-primary);
+}
+
+.rsvp__error {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--color-danger);
 }
 
 /* ------------------------------------------------------------------
@@ -1438,4 +1464,54 @@ select.field__input {
     font-size: 10px;
     letter-spacing: 2.2px;
   }
+}
+
+/* ------------------------------------------------------------------
+   Thank-you page (thank-you.html)
+   Shown to visitors without JavaScript after the RSVP form posts.
+   ------------------------------------------------------------------ */
+.thanks {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  min-height: 70vh;
+  padding: 64px 24px;
+  text-align: center;
+}
+
+/* This page has no mobile tab bar, so it needs no space reserved for one. */
+.no-tab-bar {
+  padding-bottom: 0;
+}
+
+.thanks__seal {
+  width: 92px;
+  height: 92px;
+}
+
+.thanks__title {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 30px;
+  font-weight: 500;
+  letter-spacing: 4.5px;
+  text-transform: uppercase;
+}
+
+.thanks__text {
+  margin: 0;
+  max-width: 360px;
+  font-family: var(--font-heading);
+  font-size: 17px;
+  line-height: 1.45;
+}
+
+.thanks__detail {
+  margin: 0;
+  font-size: 9.5px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-muted);
 }

@@ -1,5 +1,6 @@
 /* Olivia & Alexander — wedding site interactions
    - Highlights the nav link / mobile tab for the section currently in view.
+   - Submits the RSVP form in the background and swaps in a thank-you message.
    Smooth scrolling lives in css/styles.css so it can respect prefers-reduced-motion. */
 (function () {
   'use strict';
@@ -49,6 +50,44 @@
 
     sections.forEach(function (section) {
       observer.observe(section);
+    });
+  }
+
+  /* ------------------------------------------------------------------
+     RSVP form: submit with fetch and show an inline thank-you
+     ------------------------------------------------------------------ */
+  var form = document.querySelector('.rsvp__form');
+  var thanks = document.querySelector('.rsvp__thanks');
+  var error = document.querySelector('.rsvp__error');
+
+  if (form && thanks && error) {
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+
+      var button = form.querySelector('[type="submit"]');
+      error.hidden = true;
+      button.disabled = true;
+
+      // Netlify Forms expects a URL-encoded POST to the page holding the form.
+      var body = new URLSearchParams(new FormData(form)).toString();
+
+      fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: body
+      })
+        .then(function (response) {
+          if (!response.ok) {
+            throw new Error('RSVP submit failed with status ' + response.status);
+          }
+          form.hidden = true;
+          thanks.hidden = false;
+          thanks.focus();
+        })
+        .catch(function () {
+          error.hidden = false;
+          button.disabled = false;
+        });
     });
   }
 })();
