@@ -38,6 +38,14 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
+/* Smooth scrolling for in-page links, skipped for visitors who ask
+   their OS to reduce motion. */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
 body {
   margin: 0;
   background: var(--color-bg);
@@ -786,6 +794,11 @@ select.field__input {
 
   .site-nav__link:hover {
     color: var(--color-accent);
+  }
+
+  .site-nav__link--active {
+    color: var(--color-primary);
+    font-weight: 600;
   }
 
   /* Hero: photo left, invitation copy right */
