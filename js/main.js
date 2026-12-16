@@ -68,11 +68,10 @@
       error.hidden = true;
       button.disabled = true;
 
-      // Netlify Forms expects a URL-encoded POST to the page holding the form.
       var body = new URLSearchParams(new FormData(form)).toString();
 
-      fetch('/', {
-        method: 'POST',
+      fetch(form.action, {
+        method: form.method,
         headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
         body: body
       })

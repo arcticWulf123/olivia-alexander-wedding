@@ -90,7 +90,7 @@ The form is wired for [Netlify Forms](https://docs.netlify.com/forms/setup/),
 which catches the submission on Netlify's servers. The pieces that make it work:
 
 ```html
-<form name="rsvp" method="POST" action="thank-you.html"
+<form name="rsvp" method="POST" action="/thank-you"
       data-netlify="true" data-netlify-honeypot="bot-field">
   <input type="hidden" name="form-name" value="rsvp">
   ...
@@ -106,7 +106,7 @@ Submitting works two ways:
 
 - **JavaScript on** — `js/main.js` sends the data with `fetch()` and shows a
   thank-you message without leaving the page.
-- **JavaScript off** — the browser posts normally and lands on `thank-you.html`.
+- **JavaScript off** — the browser posts normally and lands on `/thank-you`.
 
 ## Deploying
 
