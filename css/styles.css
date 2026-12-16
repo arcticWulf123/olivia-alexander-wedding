@@ -613,6 +613,10 @@ a {
   width: 100%;
 }
 
+.rsvp__form[hidden] {
+  display: none;
+}
+
 .honeypot {
   position: absolute;
   left: -9999px;
