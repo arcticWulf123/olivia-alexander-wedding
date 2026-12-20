@@ -70,8 +70,12 @@
 
       var body = new URLSearchParams(new FormData(form)).toString();
 
-      fetch(form.action, {
-        method: form.method,
+      // Post to the page that holds the form (the site root): Netlify Forms
+      // intercepts the POST there and matches it by the hidden form-name field.
+      // form.action ("/thank-you") is only the redirect target for the
+      // no-JavaScript fallback, not the submission endpoint.
+      fetch('/', {
+        method: 'POST',
         headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
         body: body
       })
